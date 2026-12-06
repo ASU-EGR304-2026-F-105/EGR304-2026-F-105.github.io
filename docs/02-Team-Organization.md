@@ -18,4 +18,4 @@ From the information which can be reviewed in ["Appendix: Team Organization"](ht
 
 Describe the distilled purpose, function, or reason for your product to exist. From this form a team mission statement. Google's mission statement is:
 
- > “Offer a disaster-proof alternative to modern cellular/internet communication”
+ > Provide emergency responders, outdoor users, and people in areas with limited or unavailable cellular and internet coverage with a reliable, portable alternative for wireless communication during emergencies and everyday off-grid situations.
