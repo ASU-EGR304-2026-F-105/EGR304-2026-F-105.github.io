@@ -33,5 +33,5 @@ Profesors: Zane Reynolds and Dr. Kevin Nichols<br>
 
 
 ## Final Radiolink Photo
-![RadioLink System Assembly](images/A6702276.JPG)
+![Screenshot 2026-12-06 163440](images/Screenshot%202026-12-06%20163440.png)
 
