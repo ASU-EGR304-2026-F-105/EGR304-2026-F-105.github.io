@@ -8,7 +8,7 @@ This is our current circuit diagram for our final project. Utilizing a wheel and
 
 ## Images
 
-![Block Diagram](image/Diagram.png)
+![Block Diagram](image/Diagram.drawio.png)
 
 
 
