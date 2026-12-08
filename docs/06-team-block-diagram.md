@@ -19,7 +19,7 @@ This is our current circuit diagram for our final project. Utilizing a wheel and
 * Bullet Point 2
 * Bullet Point 3
 
-## Images
+## Images 
 
 ![image caption](https://idealab.asu.edu/assets/images/research/jumper1.png)  
 **Figure 2:** Here is a picture of an image linked on the internet
